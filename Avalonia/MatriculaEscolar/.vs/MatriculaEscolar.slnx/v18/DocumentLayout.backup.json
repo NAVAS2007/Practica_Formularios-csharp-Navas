@@ -1,0 +1,82 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36FE02DD-30F4-AF19-0FE0-82F5BBB79D47}|MatriculaEscolar\\MatriculaEscolar.csproj|c:\\users\\mineducyt\\desktop\\3\u00B0 a\u00F1o software\\profe javier mineros\\mod\u00FAlo 2\\actividad 10 junio\\ejercicios 16 junio\\avalonia\\matriculaescolar\\matriculaescolar\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{36FE02DD-30F4-AF19-0FE0-82F5BBB79D47}|MatriculaEscolar\\MatriculaEscolar.csproj|solutionrelative:matriculaescolar\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FE02DD-30F4-AF19-0FE0-82F5BBB79D47}|MatriculaEscolar\\MatriculaEscolar.csproj|c:\\users\\mineducyt\\desktop\\3\u00B0 a\u00F1o software\\profe javier mineros\\mod\u00FAlo 2\\actividad 10 junio\\ejercicios 16 junio\\avalonia\\matriculaescolar\\matriculaescolar\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FE02DD-30F4-AF19-0FE0-82F5BBB79D47}|MatriculaEscolar\\MatriculaEscolar.csproj|solutionrelative:matriculaescolar\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FE02DD-30F4-AF19-0FE0-82F5BBB79D47}|MatriculaEscolar\\MatriculaEscolar.csproj|c:\\users\\mineducyt\\desktop\\3\u00B0 a\u00F1o software\\profe javier mineros\\mod\u00FAlo 2\\actividad 10 junio\\ejercicios 16 junio\\avalonia\\matriculaescolar\\matriculaescolar\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36FE02DD-30F4-AF19-0FE0-82F5BBB79D47}|MatriculaEscolar\\MatriculaEscolar.csproj|solutionrelative:matriculaescolar\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\MatriculaEscolar\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "MatriculaEscolar\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\MatriculaEscolar\\MainWindow.axaml",
+              "RelativeToolTip": "MatriculaEscolar\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T03:48:05.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\MatriculaEscolar\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "MatriculaEscolar\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\MatriculaEscolar\\MainWindow.axaml.cs",
+              "RelativeToolTip": "MatriculaEscolar\\MainWindow.axaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T03:41:40.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\MatriculaEscolar\\App.axaml.cs",
+              "RelativeDocumentMoniker": "MatriculaEscolar\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\MINEDUCYT\\Desktop\\3\u00B0 A\u00D1O SOFTWARE\\PROFE JAVIER MINEROS\\MOD\u00DALO 2\\ACTIVIDAD 10 JUNIO\\EJERCICIOS 16 JUNIO\\Avalonia\\MatriculaEscolar\\MatriculaEscolar\\App.axaml.cs",
+              "RelativeToolTip": "MatriculaEscolar\\App.axaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwBcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-16T03:41:30.193Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
